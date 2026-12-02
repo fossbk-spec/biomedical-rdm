@@ -123,9 +123,9 @@ DOCS = [
         "type": "Textbook / International Framework",
         "title": "DAMA-DMBOK: Data Management Body of Knowledge (2nd Edition)",
         "doi": None,
-        "oa_id": "https://openalex.org/W4401981169", # DAMA framework foundational
-        "oa_query": "DAMA-DMBOK: Data Management Body of Knowledge",
+        "oa_query": None,
         "s2_id": None,
+        "authors": ["DAMA International"],
         "publisher": "Technics Publications",
         "year": 2017,
         "role_desc": "Bộ khung chuẩn mực toàn cầu về Quản trị dữ liệu (Data Governance), định hình vai trò Data Steward và Hội đồng quản trị dữ liệu.",
@@ -235,9 +235,12 @@ DOCS = [
         "chapter_name": "Chương 3: Chuẩn CDISC, FHIR và OMOP",
         "type": "Monograph / Textbook",
         "title": "The Book of OHDSI: Observational Health Data Sciences and Informatics",
-        "doi": "10.5281/zenodo.4154448",
-        "oa_query": "The Book of OHDSI Observational Health Data Sciences and Informatics",
+        "doi": None,
+        "oa_query": None,
         "s2_id": None,
+        "authors": ["OHDSI Community"],
+        "publisher": "Observational Health Data Sciences and Informatics (OHDSI)",
+        "year": 2021,
         "role_desc": "Sách chuyên khảo chuẩn mực của cộng đồng quốc tế về chuyển đổi dữ liệu bệnh án điện tử sang mô hình dữ liệu dùng chung OMOP CDM.",
         "monograph_mapping": {
             "section": "Mục 3.3: Mô hình dữ liệu dùng chung OMOP CDM và Hệ thống từ vựng chuẩn Athena",
@@ -272,6 +275,7 @@ DOCS = [
         "type": "SoTA Paper",
         "title": "Observational Health Data Sciences and Informatics (OHDSI): Opportunities for Observational Researchers",
         "doi": "10.3233/978-1-61499-564-7-574",
+        "oa_id": "https://openalex.org/W1126991912",
         "oa_query": None,
         "s2_id": "DOI:10.3233/978-1-61499-564-7-574",
         "role_desc": "Tuyên ngôn học thuật thiết lập mạng lưới nghiên cứu dữ liệu sức khỏe quan sát quốc tế OHDSI.",
@@ -464,49 +468,12 @@ DOCS = [
             "pitfall": "Áp dụng $\\ell$-diversity mà không kiểm soát sự phân bố tổng thể (skewness), dẫn đến nguy cơ lộ dữ liệu nếu thuộc tính nhạy cảm chiếm tỷ lệ áp đảo trong quần thể (ví dụ 99% kết quả xét nghiệm âm tính)."
         }
     },
-    # CH06
+    # CH06 (FAIR và dữ liệu sẵn sàng cho AI)
     {
-        "id": "ch06-tran2022-digital-health-policies-vietnam",
-        "citekey": "tran2022digital",
-        "chapter": "ch06",
-        "chapter_name": "Chương 6: Quản trị và pháp lý Việt Nam",
-        "type": "SoTA Paper",
-        "title": "Digital Health Policy and Programs for Hospital Information Systems in Vietnam: Systematic Review",
-        "doi": "10.2196/32392",
-        "oa_query": None,
-        "s2_id": "DOI:10.2196/32392",
-        "role_desc": "Nghiên cứu tổng quan hệ thống hóa rà soát toàn diện khung chính sách y tế số, triển khai hệ thống thông tin bệnh viện tại Việt Nam.",
-        "monograph_mapping": {
-            "section": "Mục 6.1: Khung chính sách y tế số và Hiện trạng hạ tầng dữ liệu tại Việt Nam",
-            "lifecycle_stage": "Lớp ngang: Pháp lý và đạo đức trong nghiên cứu y sinh",
-            "pedagogical_use": "Phân tích khoảng cách giữa định hướng chính sách của Bộ Y tế và thực tiễn triển khai phân mảnh tại các bệnh viện Việt Nam; làm cơ sở thực chứng để xây dựng quy chế quản trị dữ liệu nghiên cứu nội bộ (SOP RDM) khả thi cho các đơn vị trong nước.",
-            "pitfall": "Sao chép nguyên xi khung pháp lý nước ngoài (như GDPR của EU hay HIPAA của Mỹ) vào đề cương nghiên cứu tại Việt Nam mà bỏ qua các quy định chuyên ngành đặc thù của Luật Khám bệnh, chữa bệnh và các Thông tư Bộ Y tế."
-        }
-    },
-    {
-        "id": "ch06-trinhvanvinh2025-emr-vietnam",
-        "citekey": "trinhvanvinh2025emr",
-        "chapter": "ch06",
-        "chapter_name": "Chương 6: Quản trị và pháp lý Việt Nam",
-        "type": "SoTA Paper",
-        "title": "Chuyển đổi số trong quản lý hồ sơ bệnh án điện tử tại các bệnh viện Việt Nam: Thực trạng và giải pháp",
-        "doi": "10.52163/yhc.v66i4.2905",
-        "oa_query": None,
-        "s2_id": "DOI:10.52163/yhc.v66i4.2905",
-        "role_desc": "Công trình công bố năm 2025 phản ánh thực trạng và giải pháp triển khai bệnh án điện tử (EMR) gắn với lộ trình pháp lý hiện hành tại Việt Nam.",
-        "monograph_mapping": {
-            "section": "Mục 6.2: Triển khai Bệnh án điện tử theo Thông tư 13/2025/TT-BYT và Thách thức RDM",
-            "lifecycle_stage": "Lớp ngang Pháp lý; Giai đoạn 2 (Thu thập) & Giai đoạn 7 (Lưu trữ và hủy)",
-            "pedagogical_use": "Cung cấp góc nhìn thực tiễn về thời hạn hoàn thành EMR (30/9/2025 đối với bệnh viện theo Thông tư 13/2025/TT-BYT), các vấn đề về chữ ký số, lưu trữ hồ sơ bệnh án điện tử, và trách nhiệm bảo vệ dữ liệu cá nhân theo Luật Dữ liệu 91/2025/QH15.",
-            "pitfall": "Nhầm lẫn giữa việc 'bệnh viện đã bỏ bệnh án giấy' với việc 'dữ liệu EMR đã sẵn sàng cho nghiên cứu'; trên thực tế EMR vẫn chứa nhiều trường văn bản tự do, thiếu chuẩn hóa danh mục và chưa liên thông liên viện."
-        }
-    },
-    # CH07
-    {
-        "id": "ch07-clark2024-ai-readiness-bridge2ai",
+        "id": "ch06-clark2024-ai-readiness-bridge2ai",
         "citekey": "clark2024aireadiness",
-        "chapter": "ch07",
-        "chapter_name": "Chương 7: FAIR, kho lưu trữ và dữ liệu sẵn sàng cho AI",
+        "chapter": "ch06",
+        "chapter_name": "Chương 6: FAIR, kho lưu trữ và dữ liệu sẵn sàng cho AI",
         "type": "SoTA Paper",
         "title": "AI-readiness Criteria for Biomedical Data in the NIH Bridge2AI Program",
         "doi": "10.1101/2024.10.23.619844",
@@ -514,17 +481,17 @@ DOCS = [
         "s2_id": "DOI:10.1101/2024.10.23.619844",
         "role_desc": "Tiêu chuẩn quốc tế đầu tiên của sáng kiến NIH Bridge2AI định nghĩa rõ ràng các tiêu chí kỹ thuật để dữ liệu y sinh sẵn sàng cho AI/ML.",
         "monograph_mapping": {
-            "section": "Mục 7.2: Tiêu chuẩn Dữ liệu sẵn sàng cho Trí tuệ nhân tạo (AI-Ready Data Criteria)",
+            "section": "Mục 6.2: Tiêu chuẩn Dữ liệu sẵn sàng cho Trí tuệ nhân tạo (AI-Ready Data Criteria)",
             "lifecycle_stage": "Giai đoạn 6: FAIR và Chia sẻ dữ liệu cho AI",
             "pedagogical_use": "Phân tích 5 chiều kích AI-readiness: Chất lượng nhãn (Ground truth validity), Cấu trúc dữ liệu có thể nạp tự động (Machine-readable serialization), Kiểm soát sai lệch quần thể (Ethical & bias audit), Siêu dữ liệu đặc tả pipeline tiền xử lý, và Giấy phép cho phép huấn luyện mô hình.",
             "pitfall": "Tuyên bố bộ dữ liệu y sinh của mình 'đã sẵn sàng cho AI' khi mới chỉ gom các file Excel/CSV chưa được làm sạch, nhãn chẩn đoán không nhất quán và chưa đánh giá thiên lệch phân bố bệnh nhân."
         }
     },
     {
-        "id": "ch07-gebru2021-datasheets-for-datasets",
+        "id": "ch06-gebru2021-datasheets-for-datasets",
         "citekey": "gebru2021datasheets",
-        "chapter": "ch07",
-        "chapter_name": "Chương 7: FAIR, kho lưu trữ và dữ liệu sẵn sàng cho AI",
+        "chapter": "ch06",
+        "chapter_name": "Chương 6: FAIR, kho lưu trữ và dữ liệu sẵn sàng cho AI",
         "type": "SoTA Paper",
         "title": "Datasheets for datasets",
         "doi": "10.1145/3458723",
@@ -532,17 +499,17 @@ DOCS = [
         "s2_id": "DOI:10.1145/3458723",
         "role_desc": "Công trình chuẩn mực định hình văn hóa lập tài liệu minh bạch cho bộ dữ liệu (tương tự như bảng thông số kỹ thuật linh kiện điện tử).",
         "monograph_mapping": {
-            "section": "Mục 7.3: Lập tài liệu bộ dữ liệu minh bạch (Datasheets for Datasets Template)",
+            "section": "Mục 6.3: Lập tài liệu bộ dữ liệu minh bạch (Datasheets for Datasets Template)",
             "lifecycle_stage": "Giai đoạn 6: FAIR hóa và lưu trữ kho mở",
             "pedagogical_use": "Hướng dẫn người học viết một bản Datasheet hoàn chỉnh gồm 7 phần: Động cơ tạo lập, Thành phần dữ liệu, Quy trình thu thập dữ liệu, Tiền xử lý/làm sạch, Mục đích sử dụng hợp lệ và không hợp lệ, Kênh phân phối, và Kế hoạch duy trì bảo dưỡng dài hạn.",
             "pitfall": "Phát hành một bộ dữ liệu nghiên cứu công khai trên mạng mà không kèm tài liệu cảnh báo giới hạn (datasheet), dẫn đến việc các kỹ sư AI sử dụng sai ngữ cảnh lâm sàng ban đầu."
         }
     },
     {
-        "id": "ch07-wilkinson2019-fair-metrics",
+        "id": "ch06-wilkinson2019-fair-metrics",
         "citekey": "wilkinson2019evaluating",
-        "chapter": "ch07",
-        "chapter_name": "Chương 7: FAIR, kho lưu trữ và dữ liệu sẵn sàng cho AI",
+        "chapter": "ch06",
+        "chapter_name": "Chương 6: FAIR, kho lưu trữ và dữ liệu sẵn sàng cho AI",
         "type": "SoTA Paper",
         "title": "Evaluating FAIR maturity through a scalable, automated, community-governed framework",
         "doi": "10.1038/s41597-019-0184-5",
@@ -550,18 +517,18 @@ DOCS = [
         "s2_id": "DOI:10.1038/s41597-019-0184-5",
         "role_desc": "Khung thiết kế và bộ chỉ số định lượng mức độ trưởng thành FAIR có thể kiểm tra tự động hóa quy mô lớn.",
         "monograph_mapping": {
-            "section": "Mục 7.1: Đo lường mức độ trưởng thành FAIR (FAIR Maturity Assessment)",
+            "section": "Mục 6.1: Đo lường mức độ trưởng thành FAIR (FAIR Maturity Assessment)",
             "lifecycle_stage": "Giai đoạn 6: FAIR và Chia sẻ dữ liệu",
             "pedagogical_use": "Giới thiệu các công cụ tự động kiểm thử FAIR (như F-UJI, FAIR-Checker) để chấm điểm bộ dữ liệu nghiên cứu y sinh trước khi công bố lên các kho lưu trữ (Repositories như Zenodo, Figshare, PhysioNet).",
             "pitfall": "Tự đánh giá định tính chủ quan rằng dữ liệu của mình đã 'rất FAIR' mà không chạy qua các bộ kiểm tra tự động độc lập theo tiêu chuẩn RDA FAIR Data Maturity Model."
         }
     },
-    # CH08
+    # CH07 (Tái lập và phần mềm nghiên cứu)
     {
-        "id": "ch08-nasem2019-reproducibility-and-replicability",
+        "id": "ch07-nasem2019-reproducibility-and-replicability",
         "citekey": "nasem2019reproducibility",
-        "chapter": "ch08",
-        "chapter_name": "Chương 8: Tái lập và phần mềm nghiên cứu",
+        "chapter": "ch07",
+        "chapter_name": "Chương 7: Tái lập và phần mềm nghiên cứu",
         "type": "Consensus Study Report / Textbook",
         "title": "Reproducibility and Replicability in Science",
         "doi": "10.17226/25303",
@@ -569,17 +536,17 @@ DOCS = [
         "s2_id": "DOI:10.17226/25303",
         "role_desc": "Báo cáo đồng thuận chuẩn mực của Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ định nghĩa ranh giới khoa học giữa Reproducibility và Replicability.",
         "monograph_mapping": {
-            "section": "Mục 8.1: Nền tảng khái niệm về Tính tái lập tính toán (Computational Reproducibility)",
+            "section": "Mục 7.1: Nền tảng khái niệm về Tính tái lập tính toán (Computational Reproducibility)",
             "lifecycle_stage": "Giai đoạn 5: Phân tích và tái lập",
             "pedagogical_use": "Làm rõ sự phân biệt mang tính quyết định: 'Tính tái lập tính toán' (Reproducibility) = cùng dữ liệu + cùng mã phân tích -> cùng kết quả; 'Tính sao phỏng' (Replicability) = dữ liệu mới thu thập trong thử nghiệm mới -> kết luận khoa học tương đồng.",
             "pitfall": "Dùng lẫn lộn hai khái niệm Reproducibility và Replicability trong báo cáo đề tài; bỏ qua yêu cầu kiểm soát môi trường tính toán phần mềm (phần cứng, hệ điều hành, phiên bản thư viện)."
         }
     },
     {
-        "id": "ch08-ditommaso2017-nextflow-reproducible-workflows",
+        "id": "ch07-ditommaso2017-nextflow-reproducible-workflows",
         "citekey": "ditommaso2017nextflow",
-        "chapter": "ch08",
-        "chapter_name": "Chương 8: Tái lập và phần mềm nghiên cứu",
+        "chapter": "ch07",
+        "chapter_name": "Chương 7: Tái lập và phần mềm nghiên cứu",
         "type": "SoTA Paper",
         "title": "Nextflow enables reproducible computational workflows",
         "doi": "10.1038/nbt.3820",
@@ -587,17 +554,17 @@ DOCS = [
         "s2_id": "DOI:10.1038/nbt.3820",
         "role_desc": "Công trình công bố hệ quản lý quy trình tính toán Nextflow, chuẩn mực cho các pipeline tin sinh học và phân tích y sinh tái lập.",
         "monograph_mapping": {
-            "section": "Mục 8.2: Quy trình tính toán tự động và Đóng gói môi trường bằng Container",
+            "section": "Mục 7.2: Quy trình tính toán tự động và Đóng gói môi trường bằng Container",
             "lifecycle_stage": "Giai đoạn 5: Phân tích và tái lập tính toán",
             "pedagogical_use": "Trình bày kiến trúc tích hợp giữa Workflow Engine (Nextflow/Snakemake), Containerization (Docker/Singularity), và Quản lý phiên bản mã nguồn (Git) để đảm bảo một pipeline phân tích dữ liệu omics/lâm sàng có thể chạy lại chính xác 100% sau 5-10 năm.",
             "pitfall": "Lưu mã phân tích dưới dạng các đoạn script rời rạc chạy bằng tay (manual click-and-run scripts), không ghi lại seed ngẫu nhiên và không khóa phiên bản dependencies (lockfile/conda env)."
         }
     },
     {
-        "id": "ch08-barker2022-fair-principles-research-software",
+        "id": "ch07-barker2022-fair-principles-research-software",
         "citekey": "barker2022fair4rs",
-        "chapter": "ch08",
-        "chapter_name": "Chương 8: Tái lập và phần mềm nghiên cứu",
+        "chapter": "ch07",
+        "chapter_name": "Chương 7: Tái lập và phần mềm nghiên cứu",
         "type": "SoTA Paper",
         "title": "Introducing the FAIR Principles for research software",
         "doi": "10.1038/s41597-022-01710-x",
@@ -605,10 +572,47 @@ DOCS = [
         "s2_id": "DOI:10.1038/s41597-022-01710-x",
         "role_desc": "Tuyên bố quốc tế chính thức về 17 nguyên tắc FAIR áp dụng riêng cho Phần mềm nghiên cứu khoa học (FAIR4RS).",
         "monograph_mapping": {
-            "section": "Mục 8.3: Nguyên tắc FAIR cho phần mềm nghiên cứu (FAIR4RS)",
+            "section": "Mục 7.3: Nguyên tắc FAIR cho phần mềm nghiên cứu (FAIR4RS)",
             "lifecycle_stage": "Giai đoạn 5 (Phân tích) và Giai đoạn 6 (Chia sẻ phần mềm)",
             "pedagogical_use": "Phân tích điểm khác biệt giữa dữ liệu và phần mềm nghiên cứu (phần mềm có tính thực thi, dependencies thay đổi, cần quản lý phiên bản); hướng dẫn gắn mã định danh vĩnh viễn (Software DOI qua Zenodo/GitHub release), chọn giấy phép nguồn mở (MIT, Apache 2.0, GPL), và viết tệp trích dẫn chuẩn CITATION.cff.",
             "pitfall": "Coi phần mềm và mã phân tích chỉ là sản phẩm phụ 'vứt xó' sau khi xuất bản bài báo; không cấp giấy phép phần mềm (no license) khiến các nhà khoa học khác bị cấm về mặt pháp lý không được tái sử dụng mã."
+        }
+    },
+    # CH08 (Quản trị và pháp lý Việt Nam)
+    {
+        "id": "ch08-tran2022-digital-health-policies-vietnam",
+        "citekey": "tran2022digital",
+        "chapter": "ch08",
+        "chapter_name": "Chương 8: Quản trị và pháp lý Việt Nam",
+        "type": "SoTA Paper",
+        "title": "Digital Health Policy and Programs for Hospital Information Systems in Vietnam: Systematic Review",
+        "doi": "10.2196/32392",
+        "oa_query": None,
+        "s2_id": "DOI:10.2196/32392",
+        "role_desc": "Nghiên cứu tổng quan hệ thống hóa rà soát toàn diện khung chính sách y tế số, triển khai hệ thống thông tin bệnh viện tại Việt Nam.",
+        "monograph_mapping": {
+            "section": "Mục 8.1: Khung chính sách y tế số và Hiện trạng hạ tầng dữ liệu tại Việt Nam",
+            "lifecycle_stage": "Lớp ngang: Pháp lý và đạo đức trong nghiên cứu y sinh",
+            "pedagogical_use": "Phân tích khoảng cách giữa định hướng chính sách của Bộ Y tế và thực tiễn triển khai phân mảnh tại các bệnh viện Việt Nam; làm cơ sở thực chứng để xây dựng quy chế quản trị dữ liệu nghiên cứu nội bộ (SOP RDM) khả thi cho các đơn vị trong nước.",
+            "pitfall": "Sao chép nguyên xi khung pháp lý nước ngoài (như GDPR của EU hay HIPAA của Mỹ) vào đề cương nghiên cứu tại Việt Nam mà bỏ qua các quy định chuyên ngành đặc thù của Luật Khám bệnh, chữa bệnh và các Thông tư Bộ Y tế."
+        }
+    },
+    {
+        "id": "ch08-trinhvanvinh2025-emr-vietnam",
+        "citekey": "trinhvanvinh2025emr",
+        "chapter": "ch08",
+        "chapter_name": "Chương 8: Quản trị và pháp lý Việt Nam",
+        "type": "SoTA Paper",
+        "title": "Chuyển đổi số trong quản lý hồ sơ bệnh án điện tử tại các bệnh viện Việt Nam: Thực trạng và giải pháp",
+        "doi": "10.52163/yhc.v66i4.2905",
+        "oa_query": None,
+        "s2_id": "DOI:10.52163/yhc.v66i4.2905",
+        "role_desc": "Công trình công bố năm 2025 phản ánh thực trạng và giải pháp triển khai bệnh án điện tử (EMR) gắn với lộ trình pháp lý hiện hành tại Việt Nam.",
+        "monograph_mapping": {
+            "section": "Mục 8.2: Triển khai Bệnh án điện tử theo Thông tư 13/2025/TT-BYT và Thách thức RDM",
+            "lifecycle_stage": "Lớp ngang Pháp lý; Giai đoạn 2 (Thu thập) & Giai đoạn 7 (Lưu trữ và hủy)",
+            "pedagogical_use": "Cung cấp góc nhìn thực tiễn về thời hạn hoàn thành EMR (30/9/2025 đối với bệnh viện theo Thông tư 13/2025/TT-BYT), các vấn đề về chữ ký số, lưu trữ hồ sơ bệnh án điện tử, và trách nhiệm bảo vệ dữ liệu cá nhân theo Luật Dữ liệu 91/2025/QH15.",
+            "pitfall": "Nhầm lẫn giữa việc 'bệnh viện đã bỏ bệnh án giấy' với việc 'dữ liệu EMR đã sẵn sàng cho nghiên cứu'; trên thực tế EMR vẫn chứa nhiều trường văn bản tự do, thiếu chuẩn hóa danh mục và chưa liên thông liên viện."
         }
     },
     # CH09
@@ -667,10 +671,28 @@ def format_apa(authors_list: list[str], year: int | str, title: str, venue: str,
     venue_part = f" *{venue}*." if venue else ""
     return f"{auth_str} ({year}). {title}.{venue_part}{doi_part}"
 
+CHAPTER_FILES = {
+    "ch01": "../../docs/chapters/ch01_overview_and_dmp.md",
+    "ch02": "../../docs/chapters/ch02_collection_and_redcap.md",
+    "ch03": "../../docs/chapters/ch03_standards_cdisc_fhir_omop.md",
+    "ch04": "../../docs/chapters/ch04_quality_and_imputation.md",
+    "ch05": "../../docs/chapters/ch05_privacy_and_deidentification.md",
+    "ch06": "../../docs/chapters/ch06_fair_and_ai_ready.md",
+    "ch07": "../../editorial/chapter-map.yml",
+    "ch08": "../../editorial/chapter-map.yml",
+    "ch09": "../../editorial/chapter-map.yml",
+}
+
 def format_bibtex(citekey: str, entry_type: str, title: str, authors: list[str], year: int | str, venue: str, doi: str | None) -> str:
-    btype = "article" if "article" in entry_type.lower() or "journal" in entry_type.lower() else "book"
-    if "report" in entry_type.lower():
-        btype = "techreport"
+    et_low = entry_type.lower()
+    if "sota" in et_low or "article" in et_low or "journal" in et_low:
+        btype = "misc" if "biorxiv" in venue.lower() else "article"
+    elif "textbook" in et_low or "monograph" in et_low or "framework" in et_low:
+        btype = "book"
+    elif "report" in et_low:
+        btype = "book"
+    else:
+        btype = "misc"
     auth_bib = " and ".join(authors) if authors else "Unknown"
     lines = [
         f"@{btype}{{{citekey},",
@@ -682,8 +704,8 @@ def format_bibtex(citekey: str, entry_type: str, title: str, authors: list[str],
         lines.append(f"  journal = {{{venue}}},")
     elif btype == "book":
         lines.append(f"  publisher = {{{venue}}},")
-    else:
-        lines.append(f"  institution = {{{venue}}},")
+    elif venue:
+        lines.append(f"  howpublished = {{{venue}}},")
     if doi:
         lines.append(f"  doi = {{{doi}}},")
     lines.append("}")
@@ -693,7 +715,7 @@ def build_review_content(doc: dict, oa_data: dict, s2_data: dict) -> str:
     # 1. Harvested fields
     title = oa_data.get("title") or s2_data.get("title") or doc["title"]
     year = oa_data.get("publication_year") or s2_data.get("year") or doc.get("year", "n.d.")
-    
+
     # Authors
     authors = []
     if oa_data.get("authorships"):
@@ -703,7 +725,9 @@ def build_review_content(doc: dict, oa_data: dict, s2_data: dict) -> str:
                 authors.append(name)
     elif s2_data.get("authors"):
         authors = [a.get("name") for a in s2_data["authors"] if a.get("name")]
-    
+    elif doc.get("authors"):
+        authors = doc["authors"]
+
     # Venue / Publisher
     venue = ""
     if oa_data.get("primary_location", {}).get("source", {}).get("display_name"):
@@ -712,24 +736,24 @@ def build_review_content(doc: dict, oa_data: dict, s2_data: dict) -> str:
         venue = s2_data["venue"]
     elif doc.get("publisher"):
         venue = doc["publisher"]
-    
+
     # Abstract
     abstract = reconstruct_abstract(oa_data.get("abstract_inverted_index"))
     if not abstract and s2_data.get("abstract"):
         abstract = s2_data["abstract"]
     if not abstract:
-        abstract = "*(Không có tóm tắt tự động từ API hoặc tài liệu là sách giáo trình đóng)*"
-    
+        abstract = "*(Không có tóm tắt tự động từ API hoặc tài liệu là sách chuyên khảo)*"
+
     # TLDR
     tldr = s2_data.get("tldr", {}).get("text") if isinstance(s2_data.get("tldr"), dict) else None
-    
+
     # Metrics
     oa_cites = oa_data.get("cited_by_count", 0)
     s2_cites = s2_data.get("citationCount", 0)
     influential_cites = s2_data.get("influentialCitationCount", 0)
     oa_id = oa_data.get("id") or doc.get("oa_id", "N/A")
     s2_paper_id = s2_data.get("paperId", "N/A")
-    doi = doc.get("doi") or oa_data.get("doi", "").replace("https://doi.org/", "") or None
+    doi = doc.get("doi") or (oa_data.get("doi") or "").replace("https://doi.org/", "") or None
 
     # Concepts
     concepts = []
@@ -749,7 +773,8 @@ def build_review_content(doc: dict, oa_data: dict, s2_data: dict) -> str:
     authors_str = ", ".join(authors) if authors else "N/A"
     venue_str = venue if venue else "N/A"
     concepts_str = ", ".join(concepts) if concepts else "Biomedical Informatics, Data Management"
-    tldr_str = f"> **TLDR (Semantic Scholar AI):** {tldr}" if tldr else f"> **Tóm lược:** {role_desc}"
+    tldr_str = f"> **TLDR (Semantic Scholar):** {tldr}" if tldr else f"> **Tóm lược:** {role_desc}"
+    ch_link = CHAPTER_FILES.get(doc["chapter"], "../../editorial/chapter-map.yml")
 
     md = f"""---
 id: {doc['id']}
@@ -771,7 +796,7 @@ date_reviewed: {dt.date.today().isoformat()}
 
 # Hồ sơ Thẩm định Tài liệu: {title}
 
-> **Phân loại:** {doc['type']} · **Chương áp dụng:** [{doc['chapter_name']}](file:///d:/Antigravity/biomedical-rdm/docs/chapters/{doc['chapter']}_*.md)  
+> **Phân loại:** {doc['type']} · **Chương áp dụng:** [{doc['chapter_name']}]({ch_link})
 > **Vai trò trong chuyên khảo:** {role_desc}
 
 ---
@@ -919,7 +944,7 @@ def main():
 |:---:|:---|:---|:---|:---:|:---:|:---|
 """
     for idx, r in enumerate(results, 1):
-        index_md += f"| {idx} | {r['chapter'].upper()} | {r['type']} | **{r['title']}** | {r['year']} | {r['oa_cites']:,} / {r['s2_cites']:,} | [{r['file']}](file:///d:/Antigravity/biomedical-rdm/references/reviews/{r['file']}) |\n"
+        index_md += f"| {idx} | {r['chapter'].upper()} | {r['type']} | **{r['title']}** | {r['year']} | {r['oa_cites']:,} / {r['s2_cites']:,} | [{r['file']}]({r['file']}) |\n"
 
     index_md += """
 ---
