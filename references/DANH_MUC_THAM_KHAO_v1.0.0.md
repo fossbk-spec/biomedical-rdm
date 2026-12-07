@@ -484,45 +484,45 @@
 
 > `ref_115` · Đã đối chiếu, chưa kiểm toán · dùng ở: Ch.5
 
-**[116]** [thiếu tác giả]. (2021). Biomedical Informatics: Computer Applications in Health Care and Biomedicine. Springer. https://doi.org/10.1007/978-3-030-58721-5 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
+**[901]** [thiếu tác giả]. (2021). Biomedical Informatics: Computer Applications in Health Care and Biomedicine. Springer. https://doi.org/10.1007/978-3-030-58721-5 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
 
-> `ref_116` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_901` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[117]** Prokscha, S. (2024). Practical Guide to Clinical Data Management. CRC Press. https://doi.org/10.1201/9781003395621 (BIB_PENDING; bản thảo v2 ghi 4th ed. 2021 với DOI 10.1201/9780429446252 (không phân giải, doi.org 404). Crossref 27/11/2026 có các bản 2006, 2011 (10.1201/b12832), 2024 (10.1201/9781003395621); chưa xác định bản in và năm đúng.)
+**[902]** Prokscha, S. (2024). Practical Guide to Clinical Data Management. CRC Press. https://doi.org/10.1201/9781003395621 (BIB_PENDING; bản thảo v2 ghi 4th ed. 2021 với DOI 10.1201/9780429446252 (không phân giải, doi.org 404). Crossref 27/11/2026 có các bản 2006, 2011 (10.1201/b12832), 2024 (10.1201/9781003395621); chưa xác định bản in và năm đúng.)
 
-> `ref_117` · Thiếu trường thư mục, cần bổ sung · dùng ở: chưa thấy trích dẫn · cần xử lý: ban in/nam
+> `ref_902` · Thiếu trường thư mục, cần bổ sung · dùng ở: chưa thấy trích dẫn · cần xử lý: ban in/nam
 
-**[118]** Little, R. J. A., & Rubin, D. B. (2019). Statistical Analysis with Missing Data. John Wiley & Sons. https://doi.org/10.1002/9781119482260 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
+**[903]** Little, R. J. A., & Rubin, D. B. (2019). Statistical Analysis with Missing Data. John Wiley & Sons. https://doi.org/10.1002/9781119482260 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
 
-> `ref_118` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_903` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[119]** van Buuren, S. (2018). Flexible Imputation of Missing Data. Chapman and Hall/CRC. https://doi.org/10.1201/9780429492259 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
+**[904]** van Buuren, S. (2018). Flexible Imputation of Missing Data. Chapman and Hall/CRC. https://doi.org/10.1201/9780429492259 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
 
-> `ref_119` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_904` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[120]** El Emam, K. (2013). Guide to the De-Identification of Personal Health Information. Auerbach Publications (CRC Press). https://doi.org/10.1201/b14764 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
+**[905]** El Emam, K. (2013). Guide to the De-Identification of Personal Health Information. Auerbach Publications (CRC Press). https://doi.org/10.1201/b14764 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
 
-> `ref_120` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_905` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[121]** Dwork, C., & Roth, A. (2014). The algorithmic foundations of differential privacy. *Foundations and Trends in Theoretical Computer Science*, 9(3–4), 211–407. https://doi.org/10.1561/0400000042 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
+**[906]** Dwork, C., & Roth, A. (2014). The algorithmic foundations of differential privacy. *Foundations and Trends in Theoretical Computer Science*, 9(3–4), 211–407. https://doi.org/10.1561/0400000042 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
 
-> `ref_121` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_906` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[122]** National Academies of Sciences, Engineering, and Medicine. (2019). Reproducibility and Replicability in Science. National Academies Press. https://doi.org/10.17226/25303 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27. Khóa bị thiếu ở bản thảo v2 (được trích ở ch07, ch09).)
+**[907]** National Academies of Sciences, Engineering, and Medicine. (2019). Reproducibility and Replicability in Science. National Academies Press. https://doi.org/10.17226/25303 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27. Khóa bị thiếu ở bản thảo v2 (được trích ở ch07, ch09).)
 
-> `ref_122` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_907` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[123]** MIT Critical Data. (2016). Secondary Analysis of Electronic Health Records. Springer. https://doi.org/10.1007/978-3-319-43742-2 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
+**[908]** MIT Critical Data. (2016). Secondary Analysis of Electronic Health Records. Springer. https://doi.org/10.1007/978-3-319-43742-2 (VERIFIED_UNAUDITED; Crossref checked 2026-11-27.)
 
-> `ref_123` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_908` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[124]** Desai, T., Ritchie, F., & Welpton, R. (2016). Five Safes: Designing data access for research. (VERIFIED_UNAUDITED; tiêu đề, tác giả, loạt số 1601 khớp kết quả tìm kiếm kho UWE ngày 27/11/2026; chưa mở toàn văn.)
+**[909]** Desai, T., Ritchie, F., & Welpton, R. (2016). Five Safes: Designing data access for research. (VERIFIED_UNAUDITED; tiêu đề, tác giả, loạt số 1601 khớp kết quả tìm kiếm kho UWE ngày 27/11/2026; chưa mở toàn văn.)
 
-> `ref_124` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_909` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
-**[125]** Observational Health Data Sciences and Informatics (OHDSI). (2021). The Book of OHDSI: Observational Health Data Sciences and Informatics. OHDSI. https://ohdsi.github.io/TheBookOfOhdsi/ (VERIFIED_UNAUDITED; URL trả 200 và tiêu đề trang khớp ngày 27/11/2026; chưa có danh sách tác giả/biên tập. Bản thảo v2 dùng khóa ref_011 cho nguồn này; ở kho khóa ref_011 là "Our journey" (BIB_PENDING), nên chương v2 khi nhập phải đổi ref_011 thành ref_125.)
+**[910]** Observational Health Data Sciences and Informatics (OHDSI). (2021). The Book of OHDSI: Observational Health Data Sciences and Informatics. OHDSI. https://ohdsi.github.io/TheBookOfOhdsi/ (VERIFIED_UNAUDITED; URL trả 200 và tiêu đề trang khớp ngày 27/11/2026; chưa có danh sách tác giả/biên tập. Bản thảo v2 dùng khóa ref_011 cho nguồn này; ở kho khóa ref_011 là "Our journey" (BIB_PENDING), nên chương v2 khi nhập phải đổi ref_011 thành ref_910.)
 
-> `ref_125` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
+> `ref_910` · Đã đối chiếu, chưa kiểm toán · dùng ở: chưa thấy trích dẫn
 
 ## 3. Chỉ mục theo chương
 
