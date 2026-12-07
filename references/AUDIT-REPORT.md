@@ -1,6 +1,6 @@
 # Báo cáo audit tham khảo
 
-**Ngày chạy:** 2026-12-08  
+**Ngày chạy:** 2026-11-21  
 **Phạm vi:** `docs/literature-review/index.md` sau khi loại danh mục tham khảo và Phụ lục B; đối chiếu 1..103.
 
 ## Kết quả tổng quát
