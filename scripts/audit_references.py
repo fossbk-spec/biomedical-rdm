@@ -19,6 +19,17 @@ CSV = ROOT / "references" / "citation-audit.csv"
 REPORT = ROOT / "references" / "AUDIT-REPORT.md"
 CORE_EXPECTED = set(range(1, 104))
 EXTENDED_MIN = 104
+# Chapter-only keys live in two contiguous blocks: 104.. (first block, closed at 115)
+# and 901.. (from 2026-12-08; ref_116-ref_900 belong to the sister book biomedical-plasma).
+EXTENDED_BLOCKS = ((104, 115), (901, 999))
+
+
+def blocks_contiguous(numbers: list[int]) -> bool:
+    for lo, hi in EXTENDED_BLOCKS:
+        part = [n for n in numbers if lo <= n <= hi]
+        if part and part != list(range(lo, part[-1] + 1)):
+            return False
+    return all(any(lo <= n <= hi for lo, hi in EXTENDED_BLOCKS) for n in numbers)
 NUMBER_RE = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
 ENTRY_RE = re.compile(r"^@[^\{]+\{(ref_(\d{3})),", re.MULTILINE)
 FIELD_RE = re.compile(r"^\s*(doi|url|title)\s*=\s*\{(.*?)\}\s*,?\s*$", re.IGNORECASE | re.MULTILINE)
@@ -110,8 +121,8 @@ def main() -> int:
     if out_of_range:
         required_errors.append("(f) có số trích dẫn ngoài khoảng 1..103")
 
-    if extensions != extension_csv or extensions != list(range(EXTENDED_MIN, max(extensions, default=EXTENDED_MIN - 1) + 1)):
-        required_errors.append("(g) các mục chapter-only từ ref_104 phải liên tục và có dòng audit tương ứng")
+    if extensions != extension_csv or not blocks_contiguous(extensions):
+        required_errors.append("(g) các mục chapter-only phải liên tục trong từng khối (ref_104–ref_115, ref_901–ref_999) và có dòng audit tương ứng")
 
     report = f"""# Báo cáo audit tham khảo
 
